@@ -1,0 +1,26 @@
+ALL GODS - REALM NEWS
+
+Version 0.11.2 - 22 December 2026
+- The glowing floor in the Divine Nexus now stays on the floor when you look up or turn.
+
+Version 0.11.1 - 22 December 2026
+- The wheel of fate rolls one thing at a time: your people, then your role, then your talent.
+- The base game's "Destroy the tree" hints are gone.
+- The lesson arrow shows the distance first, so the name is no longer cut off.
+- The second "Kingdom" button is now "Go home".
+
+Version 0.11.0 - 22 December 2026
+- Choose your path at awakening: War, Support, Balanced, or let fate decide. The fire picks a people of that kind.
+- Sub-god contracts: a Support god can swear to an allied War or Balanced god through Envoy Elyra. Both kingdoms gain.
+- Support peoples come in Common, Uncommon and Rare. Rarer ones give their patron more.
+- A wheel of fate spins before your awakening is revealed.
+- New music for all 39 peoples, new battle and movement sounds, and an audio mixer (press J).
+- The Nexus arrival court is rebuilt with new paving, four prism pylons and a glowing floor.
+
+Version 0.10.5 - 22 December 2026
+- The tutorial is rewritten: every lesson says exactly what to press, with a gold arrow and a trail to follow.
+- Each people's island has its own weather: Death Fog, Acid Rain, Blood Mist and more.
+- No monsters spawn anywhere.
+
+Version 0.10.3 - 22 December 2026
+- A linked Discord account is needed to join. The game gives you a code; type /link CODE in the Discord server.
