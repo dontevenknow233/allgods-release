@@ -1,5 +1,9 @@
 ALL GODS - REALM NEWS
 
+Launcher 7 - 22 December 2026
+- The launcher now gets its own Java if your PC has none. You no longer need to start Minecraft 1.21.1 first.
+- Realm news now shows what every update changed.
+
 Version 0.11.2 - 22 December 2026
 - The glowing floor in the Divine Nexus now stays on the floor when you look up or turn.
 
