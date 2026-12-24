@@ -1,0 +1,2 @@
+Version 0.4.0
+Parry, ranks, classes, duels, the tower fighting floors, the 10-second seal and new monster sounds.
