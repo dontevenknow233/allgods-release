@@ -1,2 +1,4 @@
 Version 0.4.0
 Parry, ranks, classes, duels, the tower fighting floors, the 10-second seal and new monster sounds.
+
+New launcher: the game now joins the server by itself, and no longer starts without the mod.
