@@ -1,5 +1,9 @@
 ALL GODS - REALM NEWS
 
+Version 0.12.0 - 23 December 2026
+- Gods no longer have a survival hunger bar. Your faithful feed you, and you can never starve.
+- New Nourishment bar, in place of the old hunger bar: the better the food your people can offer (as they evolve and raise temples, moon wells and more), the stronger your god's blessing - quicker mending and swifter step. Gods still never fight.
+
 Launcher 8 - 22 December 2026
 - All Gods now runs on Mac. Mac players use "All Gods Launcher.command" instead of the .exe.
 
