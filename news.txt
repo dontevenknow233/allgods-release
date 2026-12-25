@@ -1,3 +1,7 @@
+Version 0.7.1 - December 24
+- Small update for the staff: /floor, /goto, /bring, /bringall and /creative.
+- The big one is on its way: new monsters on every floor, harder fights, mana and new skills, the Wayfinder, and bosses.
+
 Version 0.7.0
 - Create your character: your own name and look, instead of your Minecraft ones
 - Press O: friends, party and everybody online, all with buttons
