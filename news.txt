@@ -1,3 +1,10 @@
+Version 1.5.0
+- Bosses make an entrance: when the fight begins, their name comes across the screen, some with a painted portrait. Bringing one down gets a banner of its own
+- Boss health bars have a new look, with the boss's face beside them
+- Every familia has a sign now: wolf, phoenix, anvil, moon, stag, serpent, sun, ship, owl, rose, bear or star. Officers pick it under Familia, Sign, and everybody sees it beside your name
+- Four new living pictures while you travel: a frozen giant, a lava forge, a sunken temple and the night market
+- Seven boss portraits hang in the throne hall of Rakia
+
 Version 1.4.0
 - The whole world is decorated: garlands and flags over the avenues, statues, market carts, flower boxes, a dressed up guild hall, cathedral, arena, tower, park and canal, and furnished houses
 - The four towns have their own look now: fishing boats and nets in Melen, banners and a full throne hall in Rakia, floating crystals in Altena, dragon bones in Edas
