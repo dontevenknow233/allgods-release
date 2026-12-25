@@ -1,3 +1,8 @@
+Version 1.8.1
+- Abilities no longer need to be spammed. Press one up to a second too early, or while you are still chanting another, and it follows by itself as soon as it can. Weapon skills do the same.
+- If no enemy is in sight when you press an aimed ability, it keeps looking for half a second.
+- The dragon's circles are on the ground now, even while it is in the air. The same goes for every other boss.
+
 Version 1.8.0
 - New potions! Health, mana and stamina, from small to divine, and one that fills health and mana together. Better ones are rarer and heal much more.
 - Hold Q to drink a health potion. You see yourself drink it, and it heals for exactly as much as you drink. Let go and the rest stays in the bottle.
