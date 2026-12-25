@@ -1,3 +1,8 @@
+Version 0.6.1
+- Signs in the world point to party members you can't see
+- The big map (hold M): drag, zoom, coordinates, and right-click to put markers with a name and a colour
+- Share a marker with your party, and see markers in the world
+
 Version 0.6.0
 - Levels and EXP, shared with your party. Monsters have levels too, and get stronger with every floor
 - 49 new weapons and 28 pieces of armour in seven makes, each with a level you need
