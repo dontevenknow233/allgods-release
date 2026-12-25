@@ -1,5 +1,6 @@
-Version 0.5.1
+Version 0.5.2
 - The M map works now
+- Server restarts show a countdown at the top of the screen
 
 Version 0.5.0
 - Dungeon floors four times as big, with ore, herbs and treasure to gather
