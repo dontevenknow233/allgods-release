@@ -1,4 +1,10 @@
-Version 0.4.0
-Parry, ranks, classes, duels, the tower fighting floors, the 10-second seal and new monster sounds.
-
-New launcher: the game now joins the server by itself, and no longer starts without the mod.
+Version 0.5.0
+- Dungeon floors four times as big, with ore, herbs and treasure to gather
+- Monsters hunt you down, use special attacks and can parry
+- Elites: rare, golden, and you are warned when one is near
+- Drops from every monster, and rare flawless ones
+- 12 classes and 8 trades: blacksmith, alchemist, tamer, cook and more. H uses your trade
+- M: map of where you have been. Hold it for the big one. With a clock
+- Parties: /party invite <player>
+- Health bars over monsters
+- The tower is decorated, and the townsfolk go to bed at night
