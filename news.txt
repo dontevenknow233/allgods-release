@@ -1,3 +1,13 @@
+Version 1.4.0
+- The whole world is decorated: garlands and flags over the avenues, statues, market carts, flower boxes, a dressed up guild hall, cathedral, arena, tower, park and canal, and furnished houses
+- The four towns have their own look now: fishing boats and nets in Melen, banners and a full throne hall in Rakia, floating crystals in Altena, dragon bones in Edas
+- Shrines, camps, ruins and broken carts stand beside the roads
+- The dungeon shows who came before you: camps with tents, old mines, shrines, lost battles, and an outpost where you arrive
+- The fountains run: jets leap in arcs, water falls from bowl to bowl, and you can hear it
+- Seven paintings hang on the walls. Find them in the guild hall, the tower and the towns
+- A new title screen with one button straight into Orario. The picture is alive: water ripples, lights flicker, it moves with your mouse, and a click sends a wave through it
+- New living pictures and tips while you travel
+
 Version 1.3.1
 - Quests only come from boards now. The guild has its own board in its hall in the city, in front of the counter, and every dungeon floor has one where you arrive
 - Quests in the menu is now your list of what you have taken, with how far you are
