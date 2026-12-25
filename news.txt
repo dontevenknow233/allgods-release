@@ -1,3 +1,15 @@
+Version 0.6.0
+- Levels and EXP, shared with your party. Monsters have levels too, and get stronger with every floor
+- 49 new weapons and 28 pieces of armour in seven makes, each with a level you need
+- Gear never breaks. It wears out, and a smith mends it
+- Every monster has its own abilities: flying, spitting, ground slams, stuns, charges, howls and more
+- Monsters are smarter: they surround you, take turns, guard, and back off
+- Parry by striking at the moment something strikes at you. No key any more
+- Talk with the townsfolk and shopkeepers
+- Chef trade with 15 dishes. All trades have levels now
+- You heal very slowly by yourself. Meditating works everywhere, also on stairs
+- No more pile of angry signs over monsters
+
 Version 0.5.2
 - The M map works now
 - Server restarts show a countdown at the top of the screen
