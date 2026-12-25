@@ -1,3 +1,14 @@
+Version 1.2.0
+- Press Tab: a whole new menu instead of the player list. Round signs pop up, lists slide out, and your character stands beside them. Esc opens it too
+- New health, mana and stamina bars, round skill icons with clocks, and the game's own buttons and letters are gone everywhere
+- Sword fighting: you see your arm swing, the blade crosses the whole view and leaves a wide slash in the air, and every hit throws splinters
+- Hits in a row are counted on the right, and fill your flow: up to 10% more damage. A last-moment parry or dodge fills it faster, being hit empties it
+- Fighting players: chains connect now, no single blow can take most of your health, everybody hurt shows a health bar, and winning in a row is announced
+- The edge of your view cracks when you are nearly dead, and breaks when you fall. Get up from the new "You have fallen" window
+- Skills have their own page: read what each one does and put it on a key
+- "I'm stuck" in the settings brings you out of a hole
+- Leaving in the middle of a fight with a player asks you first
+
 Version 1.1.0
 - One menu for everything: press N, or use the button in the pause menu. No more typing
 - Travel, buying and selling houses, keys for friends, giving money, duels, trades, leveling up: all buttons now
