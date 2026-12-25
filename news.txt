@@ -1,3 +1,7 @@
+Version 1.3.1
+- Quests only come from boards now. The guild has its own board in its hall in the city, in front of the counter, and every dungeon floor has one where you arrive
+- Quests in the menu is now your list of what you have taken, with how far you are
+
 Version 1.3.0
 - A quest board stands where every floor begins, with four quests for that very floor. They pay mostly in EXP, and all four together bring extra EXP and a trinket. New ones every three hours
 - Change your keys in the menu: Settings, Keys. Click one, then press the new key or mouse button. Side buttons work, and the second weapon skill can have its own key
