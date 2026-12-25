@@ -1,6 +1,19 @@
-Version 0.7.1 - December 24
-- Small update for the staff: /floor, /goto, /bring, /bringall and /creative.
-- The big one is on its way: new monsters on every floor, harder fights, mana and new skills, the Wayfinder, and bosses.
+Version 0.8.0
+- Fighting is all new. Every weapon has its own four-blow chain: click to go on, hold for a heavy blow
+- Left Alt to dodge. A last-moment dodge gives stamina back and makes your next hit stronger
+- Every weapon has two skills of its own: R and Shift+R
+- Wear down a monster's guard (the blue line) to break it, then finish it with a heavy blow
+- Every floor has its own three monsters now, with their own drops and food. No monster lives on two floors
+- Each floor is about five times as hard as the one before. Levels go to 100, and yours was raised to match
+- Boss halls on floors 5 and 10, and a new dragon: three parts, real attacks, made for a group
+- Mana, and 68 class skills: tap G for one, hold G for the wheel. Mages have thirteen spells
+- New magic: circles, lightning, ice, meteors and more, drawn with real light
+- A Wayfinder sits at every stair. He brings you to floor 1 for free, or to any floor you know for a fare
+- The stairs are safe ground
+- Shooting from far away is weaker, and monsters storm at whoever shoots them
+
+Version 0.7.1
+- Staff commands: /floor, /goto, /bring, /bringall and /creative
 
 Version 0.7.0
 - Create your character: your own name and look, instead of your Minecraft ones
