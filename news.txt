@@ -1,3 +1,12 @@
+Version 1.1.0
+- One menu for everything: press N, or use the button in the pause menu. No more typing
+- Travel, buying and selling houses, keys for friends, giving money, duels, trades, leveling up: all buttons now
+- Invitations and duels wait in the menu with Yes and No
+- Staff have their own page: creative, floors, restart, and warn, mute, kick, ban, money and ranks for each player
+- A button in the chat chooses who reads you: everybody, your party or your familia
+- Titles can be picked by everybody now, not only by admins
+- Keys can be taken back from friends with a space in their name
+
 Version 1.0.0
 - Fifty floors! Every single one looks different: burrows, a mine, a sunken forest, honeycombs, a desert tomb, a spider's silk halls, ice, lava, clockwork, a cherry orchard, storm clouds and more
 - 102 new monsters below floor 15, three on every floor, with new tricks: they burrow, drop from the roof, freeze you, throw bombs, make copies of themselves
