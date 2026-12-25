@@ -1,3 +1,9 @@
+Version 1.7.1
+- R takes out your main weapon, and R again puts it away. It remembers which weapon you used last, and fetches it from your bag if it has to
+- The first weapon skill moved from R to F, and the second is Shift+F. You can change both under Settings, Keys
+- Your name and look are chosen once, when you first join
+- The paintings on the walls show now. Before, only their frames did
+
 Version 1.7.0
 - Your health and mana are crystals now, on both sides of your belt: a ruby that empties as you get hurt, and a sapphire for magic. The light inside moves like water
 - The small amber beside the ruby is your hunger. It shows a number once you get hungry
