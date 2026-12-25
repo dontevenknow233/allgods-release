@@ -1,3 +1,13 @@
+Version 1.8.0
+- New potions! Health, mana and stamina, from small to divine, and one that fills health and mana together. Better ones are rarer and heal much more.
+- Hold Q to drink a health potion. You see yourself drink it, and it heals for exactly as much as you drink. Let go and the rest stays in the bottle.
+- Shift and Q drinks mana. You can give mana and stamina their own keys under Menu, Settings, Keys.
+- Your bottles show beside the health and mana crystals, with how many you have.
+- Q no longer drops anything. To drop or delete something, open your bag, pick the thing up with the mouse and click Drop or Delete. Dropping works on your own plot only.
+- Every weapon is carried properly now: the spear level at the waist, the greatsword over the shoulder, the staff upright, axe and sword lowered at your side.
+- A Wayfinder waits where you arrive on floor 1. They take you to any floor you have been to, or up to the city.
+- Alchemists brew the new potions, and shops, camps, treasure and bosses have them too.
+
 Version 1.7.1
 - R takes out your main weapon, and R again puts it away. It remembers which weapon you used last, and fetches it from your bag if it has to
 - The first weapon skill moved from R to F, and the second is Shift+F. You can change both under Settings, Keys
