@@ -1,3 +1,8 @@
+Launcher 4
+- Closing the launcher really closes it now. Nothing stays open in the background
+- A new look with the gold logo and a picture that moves with your mouse
+- Update questions no longer pile up
+
 Version 1.5.0
 - Bosses make an entrance: when the fight begins, their name comes across the screen, some with a painted portrait. Bringing one down gets a banner of its own
 - Boss health bars have a new look, with the boss's face beside them
