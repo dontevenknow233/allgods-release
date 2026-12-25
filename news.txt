@@ -1,3 +1,19 @@
+Version 0.9.0
+- New players get a short tutorial with a sign that shows the way. /tutorial brings it back
+- A window to pick your class, with every skill in it
+- Four skills on four keys (Z, X, C, B) with pictures and clocks. Hold G and press a key to put a skill on it
+- The skill wheel works on a mouse button now, and R does only one thing
+- Weapon swings are new: the blade stays in view and goes round in a real arc
+- A new bag on E, with everything your gear makes of you, and a button to sort it
+- Rings, necklaces, bracelets, belts and charms in six grades, and a relic from every floor boss
+- Three new floors: 13 a sunken forest, 14 glowing caves, 15 crystal halls, with nine new monsters
+- Floor bosses stand in giant caves in front of the stairs. Beat them to go down. Nobody slips past
+- A new boss on floor 15: the Crystal Matriarch. All bosses have far more health now
+- Fairer fights: nobody near a floor's level is killed in one hit any more
+- Every stat point counts the same now, and armor, healing and poison keep up with your level
+- Magic stones are rare, and monsters far below you carry little. Floor 1 won't make you rich
+- Small slimes can be killed, grass grows in the dark floors, and monsters give up a chase properly
+
 Version 0.8.1
 - Weapons really swing now: drawn back, all the way across, and through. Others see it too
 - Stat points: three for every level, also those you already have. Press K
