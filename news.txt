@@ -1,3 +1,10 @@
+Version 0.8.1
+- Weapons really swing now: drawn back, all the way across, and through. Others see it too
+- Stat points: three for every level, also those you already have. Press K
+- Armor is a number beside your health now
+- The combo boxes under the crosshair are gone
+- No more boss bar before the fight. You only feel that something strong is near
+
 Version 0.8.0
 - Fighting is all new. Every weapon has its own four-blow chain: click to go on, hold for a heavy blow
 - Left Alt to dodge. A last-moment dodge gives stamina back and makes your next hit stronger
