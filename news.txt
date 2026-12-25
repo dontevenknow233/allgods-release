@@ -1,3 +1,7 @@
+Version 1.2.1
+- The stats page is back: it stayed empty in the new menu
+- The Stats button in the bag closes the bag properly
+
 Version 1.2.0
 - Press Tab: a whole new menu instead of the player list. Round signs pop up, lists slide out, and your character stands beside them. Esc opens it too
 - New health, mana and stamina bars, round skill icons with clocks, and the game's own buttons and letters are gone everywhere
