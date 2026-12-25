@@ -1,3 +1,9 @@
+Version 1.6.0
+- A whole new menu on Tab: a hand of painted cards. Pick You, People, World or Settings, by mouse or with the keys 1 to 4. The card lies down and shows what it holds
+- Above the cards the sun or moon crosses the sky with the hour, next to your level, floor and money
+- Right click goes one step back. Clicking the big card puts it back in your hand
+- Every window and button of Orario has the same new look
+
 Launcher 4
 - Closing the launcher really closes it now. Nothing stays open in the background
 - A new look with the gold logo and a picture that moves with your mouse
