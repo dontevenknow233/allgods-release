@@ -1,3 +1,21 @@
+Version 1.0.0
+- Fifty floors! Every single one looks different: burrows, a mine, a sunken forest, honeycombs, a desert tomb, a spider's silk halls, ice, lava, clockwork, a cherry orchard, storm clouds and more
+- 102 new monsters below floor 15, three on every floor, with new tricks: they burrow, drop from the roof, freeze you, throw bombs, make copies of themselves
+- Seven new floor bosses with their own mechanics. One climbs the walls, one stops time, one ties two of you together
+- Named monsters: every floor without a boss has a mini boss in one of its big caves
+- The rot: an infection that gets worse and jumps to your friends. Bring antidotes
+- Familias! Press J to found one or to join one. Serve one of eight gods for a gift, do tasks together, fill a common purse, rise to level 20
+- The guild has a quest board now. Six new quests every day, and guild ranks from F to S
+- Titles you earn and wear behind your name: /title
+- A locker for everybody at the Exchange, even without a house
+- All weapons look different now. Every tier has its own shapes, and every boss weapon is one of a kind
+- Seven new tiers of gear for levels 58 to 178, seven new ores, and new recipes
+- Twelve things to carry: antidotes, bandages, flasks to throw, smoke bombs, return scrolls and more
+- Fourteen new dishes for chefs. Trades go up to level 15
+- Pedlars on the way down, and a camp on floor 18 where nothing hunts you
+- Strength and shields from food and potions are a share of what you have, so they still count at high levels
+- The dungeon has been rebuilt. Your levels, gear, houses and the bosses you beat are all still there
+
 Version 0.9.0
 - New players get a short tutorial with a sign that shows the way. /tutorial brings it back
 - A window to pick your class, with every skill in it
